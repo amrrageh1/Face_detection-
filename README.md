@@ -15,7 +15,7 @@ A powerful Streamlit application for finding similar faces across a collection o
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/bavly7/Face-Recognition.git
+   git clone https://github.com/amrrageh1/Face-Recognition.git
    cd face-finder-app
    ```
 
